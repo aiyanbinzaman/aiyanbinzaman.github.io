@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="FDJftURGCJHgYOuTlGGk6BjSB9KtvDINcypn0uq-j-Y" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official personal website of Aiyan Bin Zaman (Aiyan Zaman), a student from Bangladesh interested in football, technology, gaming, creativity, and personal development.">
+  <meta name="author" content="Aiyan Bin Zaman">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://aiyanbinzaman.github.io/">
+  <meta property="og:site_name" content="Aiyan Bin Zaman">
+  <meta property="og:title" content="Aiyan Bin Zaman | Official Personal Website">
+  <meta property="og:description" content="Meet Aiyan Bin Zaman (Aiyan Zaman), a student from Bangladesh. Find his official website, Facebook, and Instagram profiles.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://aiyanbinzaman.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Aiyan Bin Zaman | Official Personal Website">
+  <meta name="twitter:description" content="Official website and social profiles of Aiyan Bin Zaman (Aiyan Zaman).">
+  <title>Aiyan Bin Zaman (Aiyan Zaman) | Official Personal Website</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: rgba(20, 29, 52, .78);
+      --text: #f4f7ff;
+      --muted: #aab6d0;
+      --accent: #79e0c3;
+      --accent2: #8ba7ff;
+      --line: rgba(255,255,255,.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text);
+      background: radial-gradient(ellipse at 80% 0%, #1a3150 0, transparent 42%),
+                  radial-gradient(ellipse at 0% 40%, #152b39 0, transparent 38%), var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 24px 0; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:800; letter-spacing:.04em; text-decoration:none; }
+    .navlinks { display:flex; gap:22px; flex-wrap:wrap; }
+    .navlinks a { color:var(--muted); text-decoration:none; font-size:.94rem; }
+    .navlinks a:hover, .social a:hover { color:var(--accent); }
+    .hero { min-height: 570px; display:grid; grid-template-columns: 1.35fr .85fr; align-items:center; gap:55px; padding:72px 0 90px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.18em; font-size:.78rem; font-weight:800; }
+    h1 { font-size:clamp(2.8rem, 7vw, 5.7rem); line-height:1.02; letter-spacing:-.055em; margin:18px 0; }
+    h1 span { color:var(--accent); }
+    .lead { color:var(--muted); font-size:1.15rem; max-width:650px; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:30px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:999px; text-decoration:none; font-weight:750; border:1px solid var(--line); }
+    .btn.primary { color:#08131b; background:var(--accent); border-color:var(--accent); }
+    .btn.secondary { color:var(--text); background:rgba(255,255,255,.04); }
+    .profile-card { background:linear-gradient(145deg, rgba(121,224,195,.14), rgba(139,167,255,.09)), var(--panel); border:1px solid var(--line); border-radius:28px; padding:30px; box-shadow:0 24px 80px rgba(0,0,0,.22); }
+    .monogram { width:112px; height:112px; border-radius:28px; display:grid; place-items:center; font-size:2.6rem; font-weight:900; color:#0b1720; background:linear-gradient(135deg,var(--accent),var(--accent2)); margin-bottom:25px; }
+    .profile-card h2 { margin:0 0 4px; font-size:1.45rem; }
+    .profile-card p { margin:0; color:var(--muted); }
+    .facts { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:24px; }
+    .fact { border:1px solid var(--line); border-radius:15px; padding:13px; }
+    .fact small { display:block; color:var(--muted); font-size:.75rem; }
+    .fact strong { font-size:.96rem; }
+    section { padding:62px 0; }
+    .section-title { font-size:clamp(1.8rem,4vw,2.5rem); margin:0 0 12px; letter-spacing:-.035em; }
+    .section-intro { color:var(--muted); max-width:700px; margin:0 0 28px; }
+    .about-box { background:var(--panel); border:1px solid var(--line); border-radius:24px; padding:30px; }
+    .interests { display:grid; grid-template-columns:repeat(4,1fr); gap:15px; }
+    .interest { padding:22px; border:1px solid var(--line); background:rgba(255,255,255,.035); border-radius:19px; }
+    .interest .icon { font-size:1.7rem; }
+    .interest h3 { margin:10px 0 4px; font-size:1.05rem; }
+    .interest p { color:var(--muted); font-size:.91rem; margin:0; }
+    .social { display:flex; gap:12px; flex-wrap:wrap; }
+    .social a { text-decoration:none; border:1px solid var(--line); background:rgba(255,255,255,.04); padding:12px 18px; border-radius:999px; font-weight:700; }
+    footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:.9rem; }
+    footer .wrap { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
+    @media (max-width:760px) {
+      .hero { grid-template-columns:1fr; gap:30px; padding:55px 0 65px; min-height:unset; }
+      .profile-card { max-width:500px; }
+      .interests { grid-template-columns:repeat(2,1fr); }
+      .navlinks { gap:12px; }
+    }
+    @media (max-width:440px) {
+      .wrap { width:min(100% - 28px,1080px); }
+      nav { align-items:flex-start; flex-direction:column; }
+      .interests { grid-template-columns:1fr; }
+      .facts { grid-template-columns:1fr 1fr; }
+      .about-box, .profile-card { padding:22px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://aiyanbinzaman.github.io/#website",
+        "url": "https://aiyanbinzaman.github.io/",
+        "name": "Aiyan Bin Zaman",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://aiyanbinzaman.github.io/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://aiyanbinzaman.github.io/#profilepage",
+        "url": "https://aiyanbinzaman.github.io/",
+        "name": "Aiyan Bin Zaman | Official Personal Website",
+        "mainEntity": { "@id": "https://aiyanbinzaman.github.io/#person" },
+        "isPartOf": { "@id": "https://aiyanbinzaman.github.io/#website" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aiyanbinzaman.github.io/#person",
+        "name": "Aiyan Bin Zaman",
+        "alternateName": ["Aiyan Zaman"],
+        "url": "https://aiyanbinzaman.github.io/",
+        "description": "Student from Bangladesh interested in football, football technology, gaming, creativity, digital platforms, and personal development.",
+        "nationality": {
+          "@type": "Country",
+          "name": "Bangladesh"
+        },
+        "sameAs": [
+          "https://www.facebook.com/share/19CK2A3z8j/",
+          "https://www.instagram.com/aiyan_zaman78/"
+        ],
+        "mainEntityOfPage": { "@id": "https://aiyanbinzaman.github.io/#profilepage" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#home">AIYAN BIN ZAMAN</a>
+        <div class="navlinks">
+          <a href="#about">About</a>
+          <a href="#interests">Interests</a>
+          <a href="#connect">Connect</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero" id="home">
+        <div>
+          <div class="eyebrow">Student · Bangladesh</div>
+          <h1>Hello, I'm<br><span>Aiyan Zaman.</span></h1>
+          <p class="lead">A student with a passion for football, technology, gaming, creativity, and continuous personal growth. I'm learning, building my skills, and working towards my dreams.</p>
+          <div class="actions">
+            <a class="btn primary" href="#about">Get to know me</a>
+            <a class="btn secondary" href="#connect">Connect with me</a>
+          </div>
+        </div>
+        <aside class="profile-card" aria-label="Profile summary">
+          <div class="monogram" aria-hidden="true">AZ</div>
+          <h2>Aiyan Bin Zaman</h2>
+          <p>Also known as Aiyan Zaman</p>
+          <div class="facts">
+            <div class="fact"><small>Based in</small><strong>Bangladesh</strong></div>
+            <div class="fact"><small>Role</small><strong>Student</strong></div>
+            <div class="fact"><small>Interested in</small><strong>Football & Tech</strong></div>
+            <div class="fact"><small>Mindset</small><strong>Always learning</strong></div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="eyebrow">A little about me</div>
+        <h2 class="section-title">Curious by nature. Driven to grow.</h2>
+        <div class="about-box">
+          <p>Aiyan Zaman, whose full name is Aiyan Bin Zaman, is a student from Bangladesh with a strong passion for football, personal development, and achieving his dreams.</p>
+          <p>He is interested in football technology, gaming, creativity, and digital platforms. He believes in continuous self-improvement and aims to develop his skills while working towards his ambitions.</p>
+        </div>
+      </section>
+
+      <section id="interests">
+        <div class="eyebrow">What inspires me</div>
+        <h2 class="section-title">My interests</h2>
+        <p class="section-intro">A few areas that keep me curious, motivated, and excited to learn.</p>
+        <div class="interests">
+          <article class="interest"><div class="icon" aria-hidden="true">⚽</div><h3>Football</h3><p>The game, its culture, and the technology around it.</p></article>
+          <article class="interest"><div class="icon" aria-hidden="true">🎮</div><h3>Gaming</h3><p>Interactive worlds, play, and digital experiences.</p></article>
+          <article class="interest"><div class="icon" aria-hidden="true">💡</div><h3>Creativity</h3><p>Exploring ideas and finding new ways to express them.</p></article>
+          <article class="interest"><div class="icon" aria-hidden="true">📈</div><h3>Personal growth</h3><p>Learning consistently and building useful skills.</p></article>
+        </div>
+      </section>
+
+      <section id="connect">
+        <div class="eyebrow">Let's connect</div>
+        <h2 class="section-title">Find me online</h2>
+        <p class="section-intro">You can follow my updates and connect with me through these profiles.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/share/19CK2A3z8j/" target="_blank" rel="me noopener noreferrer">Facebook ↗</a>
+          <a href="https://www.instagram.com/aiyan_zaman78/" target="_blank" rel="me noopener noreferrer">Instagram ↗</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Aiyan Bin Zaman. All rights reserved.</span>
+      <span>Personal website · Bangladesh</span>
+    </div>
+  </footer>
+</body>
+</html>
